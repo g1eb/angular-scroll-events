@@ -39,4 +39,4 @@ or:
 
 ## Example
 
-See [index.html](https://github.com/g1eb/angular-scroll-events/blob/master/index.html) for an example implementation or click <a href="https://rawgit.com/g1eb/angular-scroll-events/master/" target="_blank">here</a> for an interactive demo
+See [index.html](index.html) for an example implementation or click <a href="https://g1eb.github.io/angular-scroll-events/" target="_blank">here</a> for an interactive demo
