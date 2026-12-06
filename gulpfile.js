@@ -2,13 +2,17 @@ var gulp = require('gulp');
 var concat = require('gulp-concat');
 var uglify = require('gulp-uglify');
 
-gulp.task('build', function () {
-  gulp.src('src/*.js')
+function build() {
+  return gulp.src('src/*.js')
     .pipe(uglify())
     .pipe(concat('scroll-events.min.js'))
     .pipe(gulp.dest('./dist'));
-});
+}
 
-gulp.task('watch', function() {
-  gulp.watch('src/**/*.+(js|html|css)', ['build']);
-});
+function watch() {
+  return gulp.watch('src/**/*.+(js|html|css)', build);
+}
+
+exports.build = build;
+exports.watch = watch;
+exports.default = build;
