@@ -1,5 +1,7 @@
 # Angular directives for scroll events
 
+[![Angular directives for scroll events: screenshot of the live demo](social-preview.png)](https://g1eb.github.io/angular-scroll-events/)
+
 Utility library to add support for `scroll-up` and `scroll-down` events
 
 ## Installation
